@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Brain Todo</string>
+    <string name="widget_description">今日待办小组件（一键勾选与快速新建）</string>
+</resources>
